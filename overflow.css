@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 50px;
+}
+
+.overflow-demo {
+  width: 300px;
+  height: 200px;
+  padding: 10px;
+  border: 2px solid #333;
+    overflow: auto;
+ 
+  background-color: #f0f0f0;
+}
+
+.overflow-visible{
+  border: 2px solid;
+  height: 75px;
+  overflow: visible;
+}
+
+.overflow-hidden{
+  border: 2px solid;
+  height: 75px;
+  overflow: hidden;
+}
+
+.overflow-clip{
+  border: 2px solid;
+  height: 75px;
+  overflow-clip-margin: 13px;
+}
+
+.overflow-scroll{
+  border: 2px solid;
+  height: 75px;
+  overflow: scroll;
+}

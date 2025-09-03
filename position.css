@@ -1,0 +1,27 @@
+.relative{
+  position: relative;
+  top: 10px;
+  border: 5px solid rgb(59, 248, 144);
+  width: 55px;
+  height: 55px;
+  background-color: rgb(217, 4, 224);
+}
+
+#box1{
+  border: 1px solid;
+  height: 300px;
+  width: 300px;
+  background-color: aqua;
+  position: relative;
+  
+}
+
+#box2{
+  border: 1px solid;
+  height: 100px;
+  width: 100px;
+  background-color: rgb(255, 38, 0);
+  position: absolute;
+  top: 100px;
+  left: 100px;
+}

@@ -1,0 +1,27 @@
+div {
+    background: rgb(231, 136, 107);
+    width: 200px;
+    height: 200px;
+    display: block;
+}
+
+span {
+    background: rgb(147, 158, 255);
+    width: 200px;
+    height: 200px;
+    display: inline;
+}
+
+.container {
+    /* display: grid; */
+    display: flex;
+    gap: 1rem;
+}
+
+.inline-block{
+    background-color: rgb(229, 250, 112);
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    
+}
